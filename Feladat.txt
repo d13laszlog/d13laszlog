@@ -1,0 +1,15 @@
+Feladat 1
+ // Módosítani úgy a programot hogy az adatbázisban a jelszó ne olvasható formában legyen!
+    hash-kód legyen!
+pl:
+	$kodolt_jelsz =  md5($beolvasott_jelszo);
+
+
+Feladat 2
+  Kétszer kérd be a jelszót! és csak akkor kódold el ha mind a kettő azonos, és írde be az adatbázisba!
+
+Tervezd meg a project munka során milyen adatot akarsz tárolni a userről.
+
+
+
+
